@@ -43,7 +43,7 @@ _Misc._
 
 https://prezi.com/-iikf2mo1kix/introduction-to-wordpress-child-themes-filters-actions-and-frameworks/ )
 
-### Additional Links Used For Short Presentation (compiled according to subject)
+### Links Used in Short Presentation (compiled according to subject)
 
 _Anatomy_
 https://yoast.com/wordpress-theme-anatomy/ 
