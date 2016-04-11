@@ -1,4 +1,8 @@
-All code samples listed here must start with `<?php` and close with `?>`
+# Code Samples For Extended Presentation 
+
+## by Ryan Matlack and Travis Harvey
+
+### NOTE: All code samples listed here must start with `<?php` and close with `?>`
 
 **Action Hook Example 1**: This action hook code sample adds a custom meta description to the page. Inspector tools are required to see the results.
 
@@ -16,6 +20,8 @@ echo '<div class="custom-text"><h2>If you can read this, then you have successfu
 }`
 
 From: https://themify.me/docs/hooks
+
+
 With additional information from: http://code.tutsplus.com/articles/the-beginners-guide-to-wordpress-actions-and-filters--wp-27373
 
 **Filter Hook Example 1**: This filter hook code sample adds a custom "Purple" color pallette to the “twentysixteen” Wordpress theme’s selection of color customization options.
@@ -48,4 +54,6 @@ return $content;
 }`
 
 From: https://themify.me/docs/hooks
+
+
 With additional information from: http://code.tutsplus.com/articles/the-beginners-guide-to-wordpress-actions-and-filters--wp-27373
