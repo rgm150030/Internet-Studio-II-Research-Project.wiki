@@ -6,9 +6,9 @@
 
 **Action Hook Example 1**: This action hook code sample adds a custom meta description to the page. Inspector tools are required to see the results.
 
-`add_action( 'wp_head', 'my_actionhook_example' ); function my_actionhook_example() {
-echo '<meta name="description" content="Hooray! You just used an action hook!" />' . "\n";
-}`
+    add_action( 'wp_head', 'my_actionhook_example' ); function my_actionhook_example() {
+    echo '<meta name="description" content="Hooray! You just used an action hook!" />' . "\n";
+    }
 
 From: https://www.tipsandtricks-hq.com/wordpress-action-hooks-and-filter-hooks-an-introduction-4163
 
