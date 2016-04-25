@@ -80,7 +80,7 @@ From https://wordpress.org/support/topic/add-to-twenty-sixteen-color-schemes
             //that is also in the $replace_me variable with ‘Internet Studio’, thus doing a find and replace with the words.
             $content = str_replace($replace_me, 'Internet Studio',$content);
             // The function then returns the post to the main Wordpress loop to be displayed
-            //return $content;
+            return $content;
         }
     ?>
 
